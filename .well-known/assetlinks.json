@@ -7,7 +7,10 @@
       "namespace": "android_app",
       "package_name": "com.juvianstudio.ghostchat",
       "sha256_cert_fingerprints": [
-        "F8:18:1A:F6:4F:24:46:A1:9B:03:10:0B:E9:71:5D:9E:68:7A:F8:65:2C:4B:AF:68:A6:C3:24:CD:9F:82:7F:A4"
+        "F8:18:1A:F6:4F:24:46:A1:9B:03:10:0B:E9:71:5D:9E:68:7A:F8:65:2C:4B:AF:68:A6:C3:24:CD:9F:82:7F:A4",
+        "AF:22:91:7D:9C:B6:33:84:ED:29:57:62:D1:5E:D4:60:9B:CC:1E:B2:54:78:95:B8:0B:99:77:6E:7A:6F:56:1B",
+        "2D:CF:D6:7E:17:BA:9E:62:B3:35:8A:94:DF:B6:67:67:7F:60:91:A2:A1:28:4C:8C:5A:9E:33:D4:65:F8:14:E5",
+        "07:C7:07:A3:C8:43:F1:AE:CA:18:0D:90:81:EE:76:C9:DE:A2:05:B8:F9:56:8D:82:26:FF:2F:41:DA:7C:E0:2D"
       ]
     }
   }
